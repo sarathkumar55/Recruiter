@@ -1,0 +1,451 @@
+export const jobs = [
+  {
+    id: 'senior-react-engineer',
+    title: 'Senior React Engineer',
+    company: 'Northline Payments',
+    location: 'New York, NY',
+    workMode: 'Hybrid',
+    type: 'Full-time',
+    salary: '$165,000 – $195,000',
+    experience: '6+ years',
+    category: 'Software Engineering',
+    posted: '2 days ago',
+    featured: true,
+    skills: ['React', 'TypeScript', 'Node.js', 'GraphQL'],
+    summary:
+      'Lead front-end architecture for a high-volume payments platform used by banks and merchants.',
+    description:
+      'Northline Payments is hiring a Senior React Engineer to own customer-facing dashboards, design-system quality, and performance for millions of monthly transactions. You will partner with product, design, and backend teams in New York and Austin.',
+    responsibilities: [
+      'Architect reusable React and TypeScript modules for merchant and operations portals.',
+      'Improve Core Web Vitals, accessibility, and release quality across web products.',
+      'Mentor mid-level engineers and review pull requests with a high bar for clarity.',
+      'Collaborate with API teams on GraphQL contracts and real-time transaction views.',
+    ],
+    requirements: [
+      '6+ years building production web applications, with deep React experience.',
+      'Strong TypeScript, state management, and testing practices.',
+      'Experience with design systems, accessibility, and performance tuning.',
+      'Work authorization required for the role location. Hybrid schedule in New York City.',
+    ],
+    benefits: [
+      'Competitive salary plus annual bonus',
+      'Medical, dental, and vision coverage',
+      'Retirement plan with company match',
+      'Hybrid office in Midtown Manhattan',
+    ],
+  },
+  {
+    id: 'cloud-solutions-architect',
+    title: 'Cloud Solutions Architect',
+    company: 'Harbor Health Systems',
+    location: 'Chicago, IL',
+    workMode: 'Hybrid',
+    type: 'Full-time',
+    salary: '$175,000 – $210,000',
+    experience: '8+ years',
+    category: 'Cloud & DevOps',
+    posted: '3 days ago',
+    featured: true,
+    skills: ['AWS', 'Azure', 'Terraform', 'Kubernetes'],
+    summary:
+      'Design secure multi-cloud platforms for a regional healthcare network modernizing clinical systems.',
+    description:
+      'Harbor Health Systems needs a Cloud Solutions Architect to guide migrations, landing zones, and reliability standards across hospitals and clinics. This role blends hands-on architecture with stakeholder leadership.',
+    responsibilities: [
+      'Define target architectures for AWS and Azure workloads with security by design.',
+      'Create Terraform modules and Kubernetes standards for platform teams.',
+      'Advise clinical and product leaders on cost, resilience, and compliance.',
+      'Lead architecture reviews and mentor cloud engineers.',
+    ],
+    requirements: [
+      '8+ years in infrastructure or cloud architecture roles.',
+      'Hands-on AWS or Azure expertise, plus Terraform and containers.',
+      'Understanding of healthcare compliance environments is a plus.',
+      'Excellent communication with technical and executive audiences.',
+    ],
+    benefits: [
+      'Healthcare benefits from day one',
+      'Flexible hybrid schedule',
+      'Certification and conference budget',
+      'Paid volunteer time',
+    ],
+  },
+  {
+    id: 'data-engineer',
+    title: 'Senior Data Engineer',
+    company: 'BrightCart Retail',
+    location: 'Austin, TX',
+    workMode: 'Remote',
+    type: 'Full-time',
+    salary: '$150,000 – $180,000',
+    experience: '5+ years',
+    category: 'Data & AI',
+    posted: '1 day ago',
+    featured: true,
+    skills: ['Python', 'Spark', 'Snowflake', 'dbt'],
+    summary:
+      'Build trusted data pipelines that power merchandising, pricing, and customer analytics for a national retailer.',
+    description:
+      'BrightCart is expanding its data platform. You will design batch and streaming pipelines, model warehouse layers, and partner with analytics teams to deliver reliable metrics.',
+    responsibilities: [
+      'Develop Python and Spark pipelines into Snowflake with dbt models.',
+      'Improve data quality checks, lineage, and incident response.',
+      'Support real-time inventory and personalization use cases.',
+      'Document datasets so analysts can self-serve with confidence.',
+    ],
+    requirements: [
+      '5+ years of data engineering experience.',
+      'Strong SQL, Python, and warehouse modeling skills.',
+      'Experience with orchestration tools such as Airflow or Dagster.',
+      'Remote candidates should be available during core team hours.',
+    ],
+    benefits: [
+      'Fully remote role',
+      'Home office stipend',
+      'Equity participation',
+      'Unlimited PTO with team coverage planning',
+    ],
+  },
+  {
+    id: 'cybersecurity-analyst',
+    title: 'Cybersecurity Analyst',
+    company: 'Summit Federal Credit',
+    location: 'Dallas, TX',
+    workMode: 'On-site',
+    type: 'Full-time',
+    salary: '$115,000 – $140,000',
+    experience: '4+ years',
+    category: 'Cybersecurity',
+    posted: '4 days ago',
+    featured: true,
+    skills: ['SIEM', 'Incident Response', 'Splunk', 'Zero Trust'],
+    summary:
+      'Protect member data by monitoring threats, investigating alerts, and strengthening security operations.',
+    description:
+      'Summit Federal Credit is growing its security operations center. This analyst will investigate incidents, tune detections, and support compliance reporting for a regulated financial institution.',
+    responsibilities: [
+      'Monitor SIEM alerts and lead first-response investigations.',
+      'Tune detections and document playbooks for common attack paths.',
+      'Partner with IT on vulnerability remediation and access reviews.',
+      'Prepare incident summaries for leadership and auditors.',
+    ],
+    requirements: [
+      '4+ years in a SOC, security analyst, or similar role.',
+      'Hands-on SIEM experience, preferably Splunk or Microsoft Sentinel.',
+      'Knowledge of identity, endpoint, and network security controls.',
+      'Security+ or equivalent certification preferred.',
+    ],
+    benefits: [
+      'On-site Dallas campus with transit support',
+      'Pension-style retirement contribution',
+      'Tuition assistance',
+      'Annual security training budget',
+    ],
+  },
+  {
+    id: 'devops-engineer',
+    title: 'DevOps Engineer',
+    company: 'Lumen Logistics',
+    location: 'Atlanta, GA',
+    workMode: 'Hybrid',
+    type: 'Contract-to-hire',
+    salary: '$70 – $85 / hour',
+    experience: '4+ years',
+    category: 'Cloud & DevOps',
+    posted: '5 days ago',
+    featured: false,
+    skills: ['CI/CD', 'AWS', 'Docker', 'GitHub Actions'],
+    summary:
+      'Automate delivery pipelines and cloud operations for a logistics platform serving shippers.',
+    description:
+      'This contract-to-hire DevOps role focuses on release reliability, infrastructure as code, and observability for warehouse and routing applications.',
+    responsibilities: [
+      'Build and maintain CI/CD pipelines for microservices.',
+      'Manage AWS environments, secrets, and deployment safety.',
+      'Improve monitoring, alerting, and on-call runbooks.',
+      'Partner with developers to shorten lead time without sacrificing quality.',
+    ],
+    requirements: [
+      '4+ years of DevOps, SRE, or platform engineering experience.',
+      'Strong AWS, Docker, and pipeline automation skills.',
+      'Comfortable supporting production incidents.',
+      'Contract-to-hire with conversion review at six months.',
+    ],
+    benefits: [
+      'Weekly pay on contract',
+      'Conversion path to full-time employment',
+      'Hybrid Atlanta office',
+      'Overtime eligibility on critical releases',
+    ],
+  },
+  {
+    id: 'machine-learning-engineer',
+    title: 'Machine Learning Engineer',
+    company: 'Aperture Insurance',
+    location: 'San Francisco, CA',
+    workMode: 'Hybrid',
+    type: 'Full-time',
+    salary: '$180,000 – $220,000',
+    experience: '5+ years',
+    category: 'Data & AI',
+    posted: '6 days ago',
+    featured: true,
+    skills: ['Python', 'PyTorch', 'MLOps', 'Feature Stores'],
+    summary:
+      'Productionize models that improve underwriting, claims triage, and fraud detection.',
+    description:
+      'Aperture Insurance is hiring an ML Engineer to take models from experimentation into monitored production services used by underwriters across the business.',
+    responsibilities: [
+      'Deploy and monitor machine learning services with reliable MLOps practices.',
+      'Collaborate with data scientists on feature design and evaluation.',
+      'Build APIs and batch scoring jobs for claims and fraud workflows.',
+      'Track model drift, fairness, and business impact.',
+    ],
+    requirements: [
+      '5+ years of software or ML engineering experience.',
+      'Strong Python and experience shipping models to production.',
+      'Familiarity with cloud ML platforms and experiment tracking.',
+      'Clear communication with non-technical insurance stakeholders.',
+    ],
+    benefits: [
+      'Hybrid San Francisco office',
+      'Annual bonus tied to company performance',
+      'Learning budget for AI conferences',
+      'Commuter and wellness stipends',
+    ],
+  },
+  {
+    id: 'qa-automation-lead',
+    title: 'QA Automation Lead',
+    company: 'CivicGrid Software',
+    location: 'Denver, CO',
+    workMode: 'Remote',
+    type: 'Full-time',
+    salary: '$135,000 – $160,000',
+    experience: '6+ years',
+    category: 'Quality Engineering',
+    posted: '1 week ago',
+    featured: false,
+    skills: ['Playwright', 'Cypress', 'API Testing', 'CI'],
+    summary:
+      'Lead test automation for civic software used by cities, counties, and public agencies.',
+    description:
+      'CivicGrid needs a QA Automation Lead to raise release confidence across web portals, mobile field apps, and public APIs.',
+    responsibilities: [
+      'Own the automation strategy for UI, API, and regression coverage.',
+      'Coach QA engineers and embed quality practices in squads.',
+      'Integrate tests into CI with clear failure reporting.',
+      'Partner with product on acceptance criteria and risk-based testing.',
+    ],
+    requirements: [
+      '6+ years in QA, including leadership of automation efforts.',
+      'Hands-on Playwright or Cypress plus API testing.',
+      'Experience testing accessible, multi-role government software is a plus.',
+      'Remote candidates welcome.',
+    ],
+    benefits: [
+      'Remote-first culture',
+      'Quarterly team onsites',
+      'Professional development fund',
+      'Generous parental leave',
+    ],
+  },
+  {
+    id: 'product-manager-platform',
+    title: 'Technical Product Manager',
+    company: 'Helio Cloud',
+    location: 'Seattle, WA',
+    workMode: 'Hybrid',
+    type: 'Full-time',
+    salary: '$155,000 – $185,000',
+    experience: '5+ years',
+    category: 'Product',
+    posted: '3 days ago',
+    featured: false,
+    skills: ['Roadmapping', 'APIs', 'SaaS', 'Analytics'],
+    summary:
+      'Own the developer platform roadmap for a cloud infrastructure company serving enterprise customers.',
+    description:
+      'Helio Cloud is looking for a Technical Product Manager who can translate customer needs into APIs, consoles, and reliability investments.',
+    responsibilities: [
+      'Define platform roadmap priorities with engineering and design.',
+      'Interview customers and turn insights into clear product requirements.',
+      'Track adoption, latency, and support metrics after launch.',
+      'Coordinate go-to-market plans with sales and customer success.',
+    ],
+    requirements: [
+      '5+ years of product management, preferably on technical or platform products.',
+      'Comfort discussing APIs, SLAs, and developer experience.',
+      'Strong writing and stakeholder management skills.',
+      'Hybrid schedule in Seattle.',
+    ],
+    benefits: [
+      'Equity refresh program',
+      'Hybrid Seattle campus',
+      'Family-forming benefits',
+      'Annual company offsite',
+    ],
+  },
+  {
+    id: 'java-backend-engineer',
+    title: 'Java Backend Engineer',
+    company: 'Redwood Banking',
+    location: 'Charlotte, NC',
+    workMode: 'Hybrid',
+    type: 'Full-time',
+    salary: '$140,000 – $170,000',
+    experience: '5+ years',
+    category: 'Software Engineering',
+    posted: '2 days ago',
+    featured: false,
+    skills: ['Java', 'Spring Boot', 'Kafka', 'PostgreSQL'],
+    summary:
+      'Build resilient banking services for accounts, payments, and customer notifications.',
+    description:
+      'Redwood Banking is modernizing core services. You will design Java APIs, event-driven workflows, and data stores that meet bank-grade reliability standards.',
+    responsibilities: [
+      'Develop Spring Boot services and Kafka event flows.',
+      'Write clean, tested code with attention to security and auditability.',
+      'Optimize PostgreSQL queries and service performance.',
+      'Participate in design reviews and production support rotation.',
+    ],
+    requirements: [
+      '5+ years of backend engineering with Java and Spring.',
+      'Experience with messaging systems and relational databases.',
+      'Understanding of secure coding and API design.',
+      'Banking or fintech experience is preferred.',
+    ],
+    benefits: [
+      'Hybrid Charlotte office',
+      'Performance bonus',
+      'Student loan assistance',
+      'Onsite gym and cafe',
+    ],
+  },
+  {
+    id: 'it-project-manager',
+    title: 'IT Project Manager',
+    company: 'Westbridge Manufacturing',
+    location: 'Detroit, MI',
+    workMode: 'On-site',
+    type: 'Contract',
+    salary: '$65 – $78 / hour',
+    experience: '6+ years',
+    category: 'IT Leadership',
+    posted: '1 week ago',
+    featured: false,
+    skills: ['Agile', 'ERP', 'Stakeholder Mgmt', 'Risk'],
+    summary:
+      'Lead an ERP modernization program across plants, finance, and supply chain teams.',
+    description:
+      'Westbridge Manufacturing needs an IT Project Manager for a 12-month ERP rollout. You will coordinate vendors, plant stakeholders, and internal IT through go-live.',
+    responsibilities: [
+      'Own project plans, RAID logs, and executive status reporting.',
+      'Coordinate ERP vendor delivery with internal process owners.',
+      'Manage scope, budget, and change control.',
+      'Prepare plants for training, cutover, and hypercare.',
+    ],
+    requirements: [
+      '6+ years managing enterprise IT or ERP projects.',
+      'PMP or equivalent experience preferred.',
+      'Comfort working on-site with operations leaders.',
+      '12-month contract with possible extension.',
+    ],
+    benefits: [
+      'Competitive hourly rate',
+      'On-site Detroit headquarters',
+      'Clear conversion discussion if the program extends',
+      'Paid holidays after 90 days',
+    ],
+  },
+  {
+    id: 'salesforce-developer',
+    title: 'Salesforce Developer',
+    company: 'Pioneer Health Plans',
+    location: 'Phoenix, AZ',
+    workMode: 'Remote',
+    type: 'Full-time',
+    salary: '$125,000 – $150,000',
+    experience: '4+ years',
+    category: 'Enterprise Apps',
+    posted: '4 days ago',
+    featured: false,
+    skills: ['Salesforce', 'Apex', 'Lightning', 'Integrations'],
+    summary:
+      'Extend Salesforce for member services, broker portals, and care-management workflows.',
+    description:
+      'Pioneer Health Plans is hiring a Salesforce Developer to build Lightning experiences, Apex services, and integrations with claims and eligibility systems.',
+    responsibilities: [
+      'Develop Apex, Lightning Web Components, and Flow automations.',
+      'Integrate Salesforce with internal APIs and identity providers.',
+      'Support release management and sandbox strategy.',
+      'Partner with admins and business analysts on scalable solutions.',
+    ],
+    requirements: [
+      '4+ years of Salesforce development experience.',
+      'Strong Apex, SOQL, and Lightning Web Components skills.',
+      'Platform Developer I certification preferred.',
+      'Healthcare CRM experience is a plus.',
+    ],
+    benefits: [
+      'Remote employment',
+      'Certification reimbursement',
+      'Health plan options with low deductibles',
+      'Volunteer day each quarter',
+    ],
+  },
+  {
+    id: 'network-engineer',
+    title: 'Network Engineer',
+    company: 'Metro University System',
+    location: 'Boston, MA',
+    workMode: 'Hybrid',
+    type: 'Full-time',
+    salary: '$110,000 – $135,000',
+    experience: '5+ years',
+    category: 'Infrastructure',
+    posted: '5 days ago',
+    featured: false,
+    skills: ['Cisco', 'SD-WAN', 'Firewalls', 'Wi-Fi'],
+    summary:
+      'Design and operate campus, data center, and remote-access networks for a multi-campus university.',
+    description:
+      'Metro University System is hiring a Network Engineer to modernize connectivity for students, researchers, and administrative teams across Greater Boston.',
+    responsibilities: [
+      'Maintain routing, switching, wireless, and firewall platforms.',
+      'Plan SD-WAN and campus upgrades with minimal downtime.',
+      'Troubleshoot complex incidents with the NOC and security teams.',
+      'Document standards and support after-hours change windows.',
+    ],
+    requirements: [
+      '5+ years of enterprise networking experience.',
+      'Hands-on Cisco or equivalent campus networking skills.',
+      'CCNP or similar certification preferred.',
+      'Ability to work hybrid in Boston with occasional evening changes.',
+    ],
+    benefits: [
+      'University tuition benefits',
+      'Hybrid campus schedule',
+      'Pension contribution',
+      'Transit pass program',
+    ],
+  },
+]
+
+export const categories = [
+  'All',
+  ...new Set(jobs.map((job) => job.category)),
+]
+
+export const workModes = ['All', 'Remote', 'Hybrid', 'On-site']
+
+export const jobTypes = ['All', 'Full-time', 'Contract', 'Contract-to-hire']
+
+export function getJobById(id) {
+  return jobs.find((job) => job.id === id)
+}
+
+export function getFeaturedJobs() {
+  return jobs.filter((job) => job.featured)
+}

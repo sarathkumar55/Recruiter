@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKANOVA Letterhead</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root { color: #1b2836; font-family: "Source Sans 3", "Segoe UI", sans-serif; }
+      body { margin: 0; background: #e8eef2; }
+      .sheet {
+        width: min(816px, calc(100% - 32px));
+        min-height: 1056px;
+        margin: 24px auto;
+        background: #fff;
+        padding: 48px 56px 40px;
+        box-shadow: 0 16px 40px rgba(11, 47, 74, 0.12);
+        display: flex;
+        flex-direction: column;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+        padding-bottom: 18px;
+        border-bottom: 2px solid #0b2f4a;
+      }
+      header img { height: 68px; width: auto; max-width: 50%; object-fit: contain; }
+      .meta { text-align: right; color: #5b6b7c; font-size: 14px; line-height: 1.5; }
+      .meta strong { display: block; color: #0b2f4a; font-size: 15px; }
+      main { flex: 1; padding: 36px 0; }
+      .rule { height: 3px; background: linear-gradient(90deg, #2f9e62, #0b2f4a); margin-top: auto; }
+      footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding-top: 14px;
+        color: #5b6b7c;
+        font-size: 13px;
+      }
+      @media print {
+        body { background: #fff; }
+        .sheet { margin: 0; width: auto; min-height: 100vh; box-shadow: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="sheet">
+      <header>
+        <img src="./skanova-logo.png" alt="SKANOVA" />
+        <div class="meta">
+          <strong>SKANOVA</strong>
+          120 Broadway, New York, NY 10271<br />
+          +1 (800) 555-0148<br />
+          hello@skanova.com
+        </div>
+      </header>
+      <main></main>
+      <div class="rule"></div>
+      <footer>
+        <span>Staffing firm for employers and candidates</span>
+        <span>skanova.com</span>
+      </footer>
+    </article>
+  </body>
+</html>

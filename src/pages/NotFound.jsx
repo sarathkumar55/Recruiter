@@ -6,7 +6,7 @@ export default function NotFound() {
       <div className="container empty-state">
         <p className="eyebrow">404</p>
         <h1>This page is not on the map</h1>
-        <p>The link may be outdated. Head home or browse current IT jobs.</p>
+        <p>The link may be outdated. Head home or browse current openings.</p>
         <div className="hero-actions">
           <Link to="/" className="btn btn-primary">
             Go home

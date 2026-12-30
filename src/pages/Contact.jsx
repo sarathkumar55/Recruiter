@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import PageHero from '../components/PageHero'
+import Reveal from '../components/Reveal'
+import { media } from '../data/media'
 
 const emptyForm = {
   name: '',
@@ -12,8 +14,8 @@ const emptyForm = {
 
 const offices = [
   { city: 'New York', detail: '120 Broadway, New York, NY 10271', note: 'Headquarters and client meetings' },
-  { city: 'Austin', detail: 'Recruiting desk for Texas and remote roles', note: 'Cloud, data, and product hiring' },
-  { city: 'Chicago', detail: 'Coverage for Midwest enterprise and healthcare IT', note: 'Contract and full-time search' },
+  { city: 'Austin', detail: 'Texas office for remote and on-site roles', note: 'Healthcare, technology, and operations staffing' },
+  { city: 'Chicago', detail: 'Staffing coverage for Midwest healthcare, manufacturing, and finance', note: 'Contract and full-time search' },
 ]
 
 export default function Contact() {
@@ -27,9 +29,9 @@ export default function Contact() {
 
   function handleSubmit(event) {
     event.preventDefault()
-    const messages = JSON.parse(localStorage.getItem('it-recruiter-messages') || '[]')
+    const messages = JSON.parse(localStorage.getItem('skanova-messages') || '[]')
     messages.push({ ...form, submittedAt: new Date().toISOString() })
-    localStorage.setItem('it-recruiter-messages', JSON.stringify(messages))
+    localStorage.setItem('skanova-messages', JSON.stringify(messages))
     setSent(true)
   }
 
@@ -37,11 +39,13 @@ export default function Contact() {
     <>
       <PageHero
         eyebrow="Contact"
-        title="Talk with an IT Recruiter specialist"
+        title="Talk with a SKANOVA specialist"
         text="Hiring managers, candidates, and partners can reach us by form, email, or phone. We reply during business hours, Monday through Friday."
+        image={media.contactHero}
       />
       <section className="section">
         <div className="container contact-grid">
+          <Reveal>
           <div>
             <p className="eyebrow">Reach the team</p>
             <h2>Tell us what you need</h2>
@@ -52,7 +56,7 @@ export default function Contact() {
             <ul className="contact-list">
               <li>
                 <strong>Email</strong>
-                <a href="mailto:hello@itrecruiter.com">hello@itrecruiter.com</a>
+                <a href="mailto:hello@skanova.com">hello@skanova.com</a>
               </li>
               <li>
                 <strong>Phone</strong>
@@ -64,6 +68,8 @@ export default function Contact() {
               </li>
             </ul>
           </div>
+          </Reveal>
+          <Reveal delay={80}>
           {sent ? (
             <div className="success-card">
               <h2>Message sent</h2>
@@ -94,7 +100,7 @@ export default function Contact() {
                 <select name="inquiry" value={form.inquiry} onChange={update}>
                   <option>Hiring talent</option>
                   <option>Finding a job</option>
-                  <option>Contract staffing</option>
+                  <option>Contract roles</option>
                   <option>Partnership</option>
                 </select>
               </label>
@@ -107,23 +113,31 @@ export default function Contact() {
               </button>
             </form>
           )}
+          </Reveal>
         </div>
       </section>
       <section className="section section-alt">
         <div className="container">
+          <Reveal>
+          <div className="media-frame contact-banner">
+            <img src={media.contactOffice} alt="Office for client and candidate meetings" />
+          </div>
+          </Reveal>
           <div className="section-head">
             <div>
               <p className="eyebrow">Offices</p>
-              <h2>Where our recruiters work</h2>
+              <h2>Where our team works</h2>
             </div>
           </div>
           <div className="office-grid">
-            {offices.map((office) => (
-              <article key={office.city} className="office-card">
+            {offices.map((office, index) => (
+              <Reveal key={office.city} delay={index * 50}>
+              <article className="office-card">
                 <h3>{office.city}</h3>
                 <p>{office.detail}</p>
                 <p className="muted">{office.note}</p>
               </article>
+              </Reveal>
             ))}
           </div>
         </div>

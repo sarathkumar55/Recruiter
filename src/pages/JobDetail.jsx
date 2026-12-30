@@ -1,6 +1,8 @@
 import { Link, useParams } from 'react-router-dom'
 import { getJobById, jobs } from '../data/jobs'
 import JobCard from '../components/JobCard'
+import Reveal from '../components/Reveal'
+import { media } from '../data/media'
 
 export default function JobDetail() {
   const { id } = useParams()
@@ -20,13 +22,14 @@ export default function JobDetail() {
     )
   }
 
-  const related = jobs.filter((item) => item.category === job.category && item.id !== job.id).slice(0, 2)
+  const related = jobs.filter((item) => item.industry === job.industry && item.id !== job.id).slice(0, 2)
 
   return (
     <>
-      <section className="page-hero job-hero">
-        <div className="container">
-          <p className="eyebrow">{job.category}</p>
+      <section className="page-hero job-hero page-hero-photo">
+        <img className="page-hero-bg" src={media.jobHero} alt="" />
+        <div className="container page-hero-copy">
+          <p className="eyebrow">{job.industry}</p>
           <h1>{job.title}</h1>
           <p className="lead">
             {job.company} · {job.location} · {job.workMode}
@@ -49,6 +52,7 @@ export default function JobDetail() {
       </section>
       <section className="section">
         <div className="container detail-grid">
+          <Reveal>
           <article className="detail-main">
             <h2>About the role</h2>
             <p>{job.description}</p>
@@ -71,6 +75,8 @@ export default function JobDetail() {
               ))}
             </ul>
           </article>
+          </Reveal>
+          <Reveal delay={80}>
           <aside className="detail-side">
             <h3>Role snapshot</h3>
             <dl>
@@ -106,6 +112,7 @@ export default function JobDetail() {
               Apply now
             </Link>
           </aside>
+          </Reveal>
         </div>
       </section>
       {related.length ? (
@@ -115,8 +122,10 @@ export default function JobDetail() {
               <h2>Similar roles</h2>
             </div>
             <div className="job-grid">
-              {related.map((item) => (
-                <JobCard key={item.id} job={item} />
+              {related.map((item, index) => (
+                <Reveal key={item.id} delay={index * 50}>
+                  <JobCard job={item} />
+                </Reveal>
               ))}
             </div>
           </div>

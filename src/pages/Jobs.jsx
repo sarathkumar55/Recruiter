@@ -2,12 +2,14 @@ import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import PageHero from '../components/PageHero'
 import JobCard from '../components/JobCard'
-import { categories, jobs, jobTypes, workModes } from '../data/jobs'
+import Reveal from '../components/Reveal'
+import { industries, jobs, jobTypes, workModes } from '../data/jobs'
+import { media } from '../data/media'
 
 export default function Jobs() {
   const [params] = useSearchParams()
   const [query, setQuery] = useState(params.get('q') || '')
-  const [category, setCategory] = useState('All')
+  const [industry, setIndustry] = useState('All')
   const [workMode, setWorkMode] = useState('All')
   const [type, setType] = useState('All')
 
@@ -16,23 +18,24 @@ export default function Jobs() {
     return jobs.filter((job) => {
       const matchesQuery =
         !needle ||
-        [job.title, job.company, job.location, job.category, ...job.skills]
+        [job.title, job.company, job.location, job.category, job.industry, ...job.skills]
           .join(' ')
           .toLowerCase()
           .includes(needle)
-      const matchesCategory = category === 'All' || job.category === category
+      const matchesIndustry = industry === 'All' || job.industry === industry
       const matchesMode = workMode === 'All' || job.workMode === workMode
       const matchesType = type === 'All' || job.type === type
-      return matchesQuery && matchesCategory && matchesMode && matchesType
+      return matchesQuery && matchesIndustry && matchesMode && matchesType
     })
-  }, [query, category, workMode, type])
+  }, [query, industry, workMode, type])
 
   return (
     <>
       <PageHero
-        eyebrow="Open roles"
-        title="Find your next IT job"
-        text="Search current openings across software, cloud, data, security, and IT leadership. Filter by specialty, work mode, and employment type."
+        eyebrow="Find Work"
+        title="Search open roles"
+        text="Browse contract, contract-to-hire, and direct hire roles. We staff healthcare, manufacturing, finance, technology, logistics, and more."
+        image={media.jobsHero}
       />
       <section className="section">
         <div className="container">
@@ -47,9 +50,9 @@ export default function Jobs() {
               />
             </label>
             <label>
-              Specialty
-              <select value={category} onChange={(event) => setCategory(event.target.value)}>
-                {categories.map((item) => (
+              Industry
+              <select value={industry} onChange={(event) => setIndustry(event.target.value)}>
+                {industries.map((item) => (
                   <option key={item}>{item}</option>
                 ))}
               </select>
@@ -76,8 +79,10 @@ export default function Jobs() {
           </p>
           {filtered.length ? (
             <div className="job-grid">
-              {filtered.map((job) => (
-                <JobCard key={job.id} job={job} />
+              {filtered.map((job, index) => (
+                <Reveal key={job.id} delay={index * 40}>
+                  <JobCard job={job} />
+                </Reveal>
               ))}
             </div>
           ) : (

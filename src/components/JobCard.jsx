@@ -15,7 +15,7 @@ export default function JobCard({ job }) {
             {initials}
           </span>
           <div>
-            <span className="pill">{job.category}</span>
+            <span className="pill">{job.industry}</span>
             <p className="job-company">
               {job.company} · {job.location}
             </p>

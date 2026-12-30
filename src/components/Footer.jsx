@@ -8,35 +8,33 @@ export default function Footer() {
         <div>
           <Logo light />
           <p>
-            IT Recruiter helps companies hire technology talent and helps IT professionals
-            find work that fits their skills, location, and career goals.
+            SKANOVA is a staffing firm. We staff healthcare, manufacturing, finance, technology,
+            and other industries, and we help professionals find contract and full-time work.
           </p>
         </div>
         <div>
-          <h3>Explore</h3>
-          <Link to="/jobs">Open jobs</Link>
-          <Link to="/services">Services</Link>
+          <h3>Find Work</h3>
+          <Link to="/jobs">Search jobs</Link>
+          <Link to="/candidates">Candidate support</Link>
+          <Link to="/contact">Submit your resume</Link>
+        </div>
+        <div>
+          <h3>Solutions</h3>
+          <Link to="/services">Talent solutions</Link>
           <Link to="/employers">Hire talent</Link>
-          <Link to="/candidates">Find a role</Link>
+          <Link to="/payments">Payments</Link>
         </div>
         <div>
           <h3>Company</h3>
           <Link to="/about">About us</Link>
           <Link to="/contact">Contact</Link>
-          <Link to="/payments">Payments</Link>
-          <a href="mailto:hello@itrecruiter.com">hello@itrecruiter.com</a>
+          <a href="mailto:hello@skanova.com">hello@skanova.com</a>
           <a href="tel:+18005550148">+1 (800) 555-0148</a>
-        </div>
-        <div>
-          <h3>Offices</h3>
-          <p>New York · Austin · Chicago</p>
-          <p>Remote coverage for distributed teams</p>
-          <p>Monday–Friday, 8:00 AM–6:00 PM</p>
         </div>
       </div>
       <div className="container footer-bottom">
-        <p>© 2026 IT Recruiter. All rights reserved.</p>
-        <p>Equal opportunity recruiting for employers and candidates.</p>
+        <p>© 2026 SKANOVA. All rights reserved.</p>
+        <p>Equal opportunity staffing for employers and candidates.</p>
       </div>
     </footer>
   )

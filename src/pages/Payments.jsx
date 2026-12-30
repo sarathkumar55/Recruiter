@@ -1,13 +1,15 @@
 import PageHero from '../components/PageHero'
+import Reveal from '../components/Reveal'
+import { media } from '../data/media'
 
 const packages = [
   {
     name: 'Direct hire placement',
-    detail: 'One-time fee for a completed full-time IT hire',
+    detail: 'One-time fee for a completed full-time hire',
     amount: '$8,500',
   },
   {
-    name: 'Contract staffing deposit',
+    name: 'Contract assignment deposit',
     detail: 'Opening deposit for a contract specialist assignment',
     amount: '$2,400',
   },
@@ -23,15 +25,17 @@ export default function Payments() {
     <>
       <PageHero
         eyebrow="Payments"
-        title="Secure checkout for recruiting services"
-        text="Review your recruiting invoice and choose a payment method. This page is a payment interface preview for IT Recruiter transactions."
+        title="Secure checkout for staffing services"
+        text="Review your invoice and choose a payment method. This page is a payment interface preview for SKANOVA transactions."
+        image={media.paymentsHero}
       />
       <section className="section">
         <div className="container payment-layout">
+          <Reveal>
           <div className="payment-main">
             <div className="payment-card">
               <p className="eyebrow">Choose a service</p>
-              <h2>Recruiting packages</h2>
+              <h2>Service packages</h2>
               <div className="package-list">
                 {packages.map((item, index) => (
                   <label key={item.name} className={`package-option ${index === 0 ? 'selected' : ''}`}>
@@ -85,7 +89,7 @@ export default function Payments() {
               </div>
 
               <div className="card-preview">
-                <p>IT Recruiter Checkout</p>
+                <p>SKANOVA Checkout</p>
                 <strong>4242 •••• •••• 4242</strong>
                 <div>
                   <span>Jordan Hale</span>
@@ -121,7 +125,9 @@ export default function Payments() {
               </p>
             </div>
           </div>
+          </Reveal>
 
+          <Reveal delay={80}>
           <aside className="payment-summary">
             <p className="eyebrow">Order summary</p>
             <h2>Transaction details</h2>
@@ -159,6 +165,7 @@ export default function Payments() {
               <span>Bank</span>
             </div>
           </aside>
+          </Reveal>
         </div>
       </section>
     </>

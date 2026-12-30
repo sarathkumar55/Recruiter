@@ -1,17 +1,19 @@
 import { Link } from 'react-router-dom'
 import PageHero from '../components/PageHero'
+import Reveal from '../components/Reveal'
+import { media } from '../data/media'
 
 const reasons = [
   'Shortlists built from screened, interested candidates',
   'Compensation guidance based on current market data',
   'Coverage for remote, hybrid, and on-site roles',
-  'Support for W-2 contract and full-time hiring',
+  'Support for contract and full-time hiring',
   'Replacement commitment on eligible direct-hire placements',
 ]
 
 const process = [
-  { number: '01', title: 'Role briefing', text: 'We capture the stack, outcomes, interview loop, and compensation range before outreach begins.' },
-  { number: '02', title: 'Market search', text: 'Recruiters source, screen, and confirm interest, location, and work authorization.' },
+  { number: '01', title: 'Role briefing', text: 'We capture the work, outcomes, interview loop, and compensation range before outreach begins.' },
+  { number: '02', title: 'Market search', text: 'Our team sources, screens, and confirms interest, location, and work authorization.' },
   { number: '03', title: 'Shortlist', text: 'You receive a small set of candidates with notes on fit, availability, and salary expectations.' },
   { number: '04', title: 'Offer support', text: 'We help close the hire and stay available through the first weeks of onboarding.' },
 ]
@@ -20,9 +22,10 @@ export default function Employers() {
   return (
     <>
       <PageHero
-        eyebrow="For employers"
-        title="Hire IT talent without slowing the rest of the business"
-        text="IT Recruiter partners with hiring managers, talent acquisition teams, and founders who need reliable technology hiring."
+        eyebrow="Solutions"
+        title="Staff the roles that keep the rest of the business moving"
+        text="SKANOVA is a staffing partner for hiring managers, talent teams, and founders. We staff healthcare, manufacturing, finance, technology, and more."
+        image={media.employersHero}
       >
         <div className="hero-actions">
           <Link to="/contact" className="btn btn-primary">
@@ -37,41 +40,65 @@ export default function Employers() {
         </div>
       </PageHero>
       <section className="section">
-        <div className="container split">
-          <div>
-            <p className="eyebrow">Why teams call us</p>
-            <h2>A recruiting partner that stays close to the work</h2>
-            <p>
-              We start with a briefing on the team, the stack, and the outcomes the hire must
-              deliver. Then we search, screen, and present candidates who can do the job and
-              communicate clearly with the people they will work beside.
-            </p>
-            <ul className="check-list">
-              {reasons.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-            <Link to="/contact" className="btn btn-primary">
-              Request talent
-            </Link>
-          </div>
-          <div className="card-grid">
-            <article className="info-card">
-              <h3>Startup and scale-up teams</h3>
-              <p>Find builders who can ship, document, and grow with a changing product.</p>
-            </article>
-            <article className="info-card">
-              <h3>Enterprise IT organizations</h3>
-              <p>Staff modernization programs, support desks, and platform teams with proven specialists.</p>
-            </article>
-            <article className="info-card">
-              <h3>Regulated industries</h3>
-              <p>Hire people who understand audit trails, access control, and careful change management.</p>
-            </article>
-          </div>
+        <div className="container split media-split">
+          <Reveal>
+            <div>
+              <p className="eyebrow">Why teams call us</p>
+              <h2>A staffing partner that stays close to the work</h2>
+              <p>
+                We start with a briefing on the team, the setting, and the outcomes the hire must
+                deliver. Then we search, screen, and present candidates who can do the job and
+                communicate clearly with the people they will work beside.
+              </p>
+              <ul className="check-list">
+                {reasons.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+              <Link to="/contact" className="btn btn-primary">
+                Request talent
+              </Link>
+            </div>
+          </Reveal>
+          <Reveal delay={100}>
+            <div className="media-frame">
+              <img src={media.employersPartner} alt="Colleagues working through a shared problem" />
+            </div>
+          </Reveal>
         </div>
       </section>
       <section className="section section-alt">
+        <div className="container card-grid three">
+          <Reveal>
+            <article className="info-card media-card">
+              <img src={media.industryHealth} alt="" />
+              <div className="media-card-body">
+                <h3>Healthcare staffing</h3>
+                <p>We staff clinicians, coordinators, and operations talent who can work in regulated care settings.</p>
+              </div>
+            </article>
+          </Reveal>
+          <Reveal delay={80}>
+            <article className="info-card media-card">
+              <img src={media.industryManufacturing} alt="" />
+              <div className="media-card-body">
+                <h3>Manufacturing staffing</h3>
+                <p>We staff production, quality, maintenance, and modernization programs with proven specialists.</p>
+              </div>
+            </article>
+          </Reveal>
+          <Reveal delay={160}>
+            <article className="info-card media-card">
+              <img src={media.employersRegulated} alt="" />
+              <div className="media-card-body">
+                <h3>Finance staffing</h3>
+                <p>We staff people who understand audit trails, controls, and careful change management.</p>
+              </div>
+            </article>
+          </Reveal>
+        </div>
+      </section>
+      <section className="section">
         <div className="container">
           <div className="section-head">
             <div>
@@ -80,12 +107,14 @@ export default function Employers() {
             </div>
           </div>
           <div className="card-grid four">
-            {process.map((step) => (
-              <article key={step.number} className="step-card">
-                <span>{step.number}</span>
-                <h3>{step.title}</h3>
-                <p>{step.text}</p>
-              </article>
+            {process.map((step, index) => (
+              <Reveal key={step.number} delay={index * 70}>
+                <article className="step-card">
+                  <span>{step.number}</span>
+                  <h3>{step.title}</h3>
+                  <p>{step.text}</p>
+                </article>
+              </Reveal>
             ))}
           </div>
         </div>

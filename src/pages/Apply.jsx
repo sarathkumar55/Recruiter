@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import PageHero from '../components/PageHero'
+import Reveal from '../components/Reveal'
 import { getJobById } from '../data/jobs'
+import { media } from '../data/media'
 
 const emptyForm = {
   name: '',
@@ -42,14 +44,14 @@ export default function Apply() {
 
   function handleSubmit(event) {
     event.preventDefault()
-    const applications = JSON.parse(localStorage.getItem('it-recruiter-applications') || '[]')
+    const applications = JSON.parse(localStorage.getItem('skanova-applications') || '[]')
     applications.push({
       ...form,
       jobId: job.id,
       jobTitle: job.title,
       submittedAt: new Date().toISOString(),
     })
-    localStorage.setItem('it-recruiter-applications', JSON.stringify(applications))
+    localStorage.setItem('skanova-applications', JSON.stringify(applications))
     setSubmitted(true)
   }
 
@@ -58,10 +60,12 @@ export default function Apply() {
       <PageHero
         eyebrow="Application"
         title={`Apply for ${job.title}`}
-        text={`${job.company} · ${job.location} · ${job.workMode}. An IT Recruiter specialist will review your details and follow up within two business days.`}
+        text={`${job.company} · ${job.location} · ${job.workMode}. A SKANOVA specialist will review your details and follow up within two business days.`}
+        image={media.applyHero}
       />
       <section className="section">
         <div className="container form-wrap">
+          <Reveal>
           {submitted ? (
             <div className="success-card">
               <h2>Application received</h2>
@@ -109,7 +113,7 @@ export default function Apply() {
                 />
               </label>
               <label>
-                Note to the recruiter
+                Note to the hiring team
                 <textarea name="note" rows="5" value={form.note} onChange={update} />
               </label>
               <button type="submit" className="btn btn-primary">
@@ -117,6 +121,7 @@ export default function Apply() {
               </button>
             </form>
           )}
+          </Reveal>
         </div>
       </section>
     </>
